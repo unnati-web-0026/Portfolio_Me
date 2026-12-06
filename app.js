@@ -2,6 +2,7 @@
   'use strict';
 
   const header = document.getElementById('site-header');
+  const themeToggle = document.getElementById('theme-toggle');
   const menuToggle = document.getElementById('menu-toggle');
   const navLinks = document.getElementById('nav-links');
   const navItems = Array.from(document.querySelectorAll('.nav-link'));
@@ -27,6 +28,52 @@
 
   if (yearEl) {
     yearEl.textContent = new Date().getFullYear();
+  }
+
+  // Light / Dark theme toggle
+  function applyTheme(theme) {
+    document.documentElement.setAttribute('data-theme', theme);
+    if (themeToggle) {
+      const isDark = theme === 'dark';
+      themeToggle.setAttribute('aria-pressed', String(isDark));
+      themeToggle.setAttribute(
+        'aria-label',
+        isDark ? 'Switch to light mode' : 'Switch to dark mode'
+      );
+    }
+  }
+
+  const initialTheme =
+    document.documentElement.getAttribute('data-theme') || 'light';
+  applyTheme(initialTheme);
+
+  if (themeToggle) {
+    themeToggle.addEventListener('click', () => {
+      const current =
+        document.documentElement.getAttribute('data-theme') === 'dark'
+          ? 'dark'
+          : 'light';
+      const next = current === 'dark' ? 'light' : 'dark';
+      applyTheme(next);
+      try {
+        localStorage.setItem('theme', next);
+      } catch {
+        // Ignore storage errors in restricted contexts
+      }
+    });
+  }
+
+  if (window.matchMedia) {
+    const colorSchemeQuery = window.matchMedia('(prefers-color-scheme: dark)');
+    colorSchemeQuery.addEventListener('change', (event) => {
+      try {
+        if (!localStorage.getItem('theme')) {
+          applyTheme(event.matches ? 'dark' : 'light');
+        }
+      } catch {
+        applyTheme(event.matches ? 'dark' : 'light');
+      }
+    });
   }
 
   // Toast helper
