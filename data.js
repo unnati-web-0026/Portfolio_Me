@@ -67,7 +67,7 @@ const PROJECTS_DATA = [
       'Built an interactive Streamlit interface with Plotly visualizations for real-time predictions.',
     ],
     tags: ['Python', 'Scikit-learn', 'Pandas', 'NumPy', 'Streamlit', 'Plotly'],
-    githubUrl: 'https://github.com/unnati-web-0026?tab=repositories',
+    githubUrl: 'https://github.com/unnati-web-0026/BankPredict_AI',
     liveDemoUrl: '', // Add your Streamlit Cloud URL here when ready
   },
   {
@@ -84,7 +84,7 @@ const PROJECTS_DATA = [
       'Added configurable thresholds and multi-format report exports (CSV, PDF, Excel).',
     ],
     tags: ['Python', 'Streamlit', 'OpenCV', 'YOLOv8', 'Plotly'],
-    githubUrl: 'https://github.com/unnati-web-0026?tab=repositories',
+    githubUrl: 'https://github.com/unnati-web-0026/Smart_traffic_dashboard',
     liveDemoUrl: '', // Add your Streamlit Cloud URL here when ready
   },
   {
