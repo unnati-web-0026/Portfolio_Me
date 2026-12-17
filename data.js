@@ -34,6 +34,8 @@ const SKILLS_DATA = [
       'Seaborn',
       'Plotly',
       'MySQL',
+      'MS Excel',
+      'Power BI',
     ],
   },
   {
@@ -103,6 +105,23 @@ const PROJECTS_DATA = [
     tags: ['Python', 'Gemini API', 'python-telegram-bot', 'asyncio', 'Render'],
     githubUrl: 'https://github.com/unnati-web-0026/FaauBot-agent',
     liveDemoUrl: '', // Add your Render / Telegram bot link here when ready
+  },
+  {
+    id: 'sales-analytics-bi-dashboard',
+    title: 'Sales Analytics & Business Intelligence Dashboard',
+    domain: 'analytics',
+    domainLabel: 'Data Analytics',
+    highlight: 'Power BI + MS Excel',
+    summary:
+      'End-to-end sales analytics and BI solution built with MS Excel and Power BI Desktop, transforming 9,994 Superstore order records into a Star Schema model and multi-page interactive dashboards.',
+    highlights: [
+      'Cleaned and standardized 9,994 transactional records in MS Excel, fixing date formats and building Pivot Tables with reconciled revenue ($2.30M) and profit ($286.4K).',
+      'Built a Star Schema data model (Fact_Sales and 4 dimension tables) in Power BI Desktop with Power Query ETL and time-intelligence DAX measures.',
+      'Designed 4 interactive report pages (Executive Overview, Regional Sales Performance, Profitability Deep Dive, and Order Details drill-through) with synced slicers.',
+    ],
+    tags: ['Power BI', 'MS Excel', 'DAX', 'Power Query', 'Pivot Tables', 'Data Modeling'],
+    githubUrl: 'https://github.com/unnati-web-0026/sales-analytics-bi-dashboard',
+    liveDemoUrl: '', // Add your Power BI Service / live demo URL here when ready
   },
 ];
 
